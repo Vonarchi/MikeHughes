@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import Layout from "@/components/Layout";
+import PageHero from "@/components/PageHero";
+import heroImage from "@/assets/heroes/hero-lakefront.webp";
+import heroImageSmall from "@/assets/heroes/hero-lakefront-960.webp";
 import SectionHeading from "@/components/SectionHeading";
 import FadeInView from "@/components/FadeInView";
 
@@ -17,15 +20,15 @@ const TheBook = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="py-20 md:py-32 bg-card">
-        <div className="container mx-auto px-4 md:px-8">
-          <SectionHeading
-            label="The Book"
-            title="Unsilenced: A Memoir by Mike H"
-            description="A raw, unflinching account of survival — from the streets to diagnosis to finding purpose through pain. This book is being written in real time."
-          />
-        </div>
-      </section>
+      <PageHero
+        image={heroImage}
+        imageSmall={heroImageSmall}
+        alt="Chicago skyline at sunrise seen from a dark lakefront path"
+        focus="75% center"
+        label="The Book"
+        title="Unsilenced: A Memoir by Mike H"
+        description="A raw, unflinching account of survival — from the streets to diagnosis to finding purpose through pain. This book is being written in real time."
+      />
 
       {/* Book Description */}
       <section className="py-16 md:py-24">
@@ -56,7 +59,7 @@ const TheBook = () => {
         <div className="container mx-auto px-4 md:px-8">
           <SectionHeading
             label="Themes"
-            title="What the Book Explores"
+        title="What the Book Explores"
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
             {themes.map((theme, i) => (
@@ -99,8 +102,8 @@ const TheBook = () => {
       <section className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4 md:px-8 text-center">
           <SectionHeading
-            title="Stay Updated"
-            description="The book is being written. Be the first to know when it's ready."
+        title="Stay Updated"
+        description="The book is being written. Be the first to know when it's ready."
           />
           <FadeInView>
             <Link

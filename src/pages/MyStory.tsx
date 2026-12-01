@@ -1,5 +1,7 @@
 import Layout from "@/components/Layout";
-import SectionHeading from "@/components/SectionHeading";
+import PageHero from "@/components/PageHero";
+import heroImage from "@/assets/heroes/hero-street-walk.webp";
+import heroImageSmall from "@/assets/heroes/hero-street-walk-960.webp";
 import FadeInView from "@/components/FadeInView";
 import { motion } from "framer-motion";
 
@@ -40,15 +42,15 @@ const MyStory = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="py-20 md:py-32 bg-card">
-        <div className="container mx-auto px-4 md:px-8">
-          <SectionHeading
-            label="My Story"
-            title="From Silence to Strength"
-            description="This is not a story about sickness. It's a story about survival, transformation, and the courage to speak when the world tells you to stay quiet."
-          />
-        </div>
-      </section>
+      <PageHero
+        image={heroImage}
+        imageSmall={heroImageSmall}
+        alt="A man walking alone down a Chicago sidewalk toward the sunrise"
+        focus="70% center"
+        label="My Story"
+        title="From Silence to Strength"
+        description="This is not a story about sickness. It's a story about survival, transformation, and the courage to speak when the world tells you to stay quiet."
+      />
 
       {/* Timeline */}
       <section className="py-16 md:py-24">

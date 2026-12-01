@@ -1,5 +1,8 @@
 import { ExternalLink, Heart, Shield, MessageCircle } from "lucide-react";
 import Layout from "@/components/Layout";
+import PageHero from "@/components/PageHero";
+import heroImage from "@/assets/heroes/hero-lakefront.webp";
+import heroImageSmall from "@/assets/heroes/hero-lakefront-960.webp";
 import SectionHeading from "@/components/SectionHeading";
 import FadeInView from "@/components/FadeInView";
 
@@ -53,15 +56,15 @@ const Resources = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="py-20 md:py-32 bg-card">
-        <div className="container mx-auto px-4 md:px-8">
-          <SectionHeading
-            label="Resources"
-            title="Knowledge Is Power"
-            description="Plain-language education about HIV. No medical jargon. No judgment. Just facts, support, and hope."
-          />
-        </div>
-      </section>
+      <PageHero
+        image={heroImage}
+        imageSmall={heroImageSmall}
+        alt="Chicago skyline at sunrise seen from a dark lakefront path"
+        focus="75% center"
+        label="Resources"
+        title="Knowledge Is Power"
+        description="Plain-language education about HIV. No medical jargon. No judgment. Just facts, support, and hope."
+      />
 
       {/* HIV Education */}
       <section className="py-16 md:py-24">

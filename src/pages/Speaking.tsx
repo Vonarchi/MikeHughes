@@ -1,5 +1,8 @@
 import { useState } from "react";
 import Layout from "@/components/Layout";
+import PageHero from "@/components/PageHero";
+import heroImage from "@/assets/heroes/hero-stage.webp";
+import heroImageSmall from "@/assets/heroes/hero-stage-960.webp";
 import SectionHeading from "@/components/SectionHeading";
 import FadeInView from "@/components/FadeInView";
 import { toast } from "sonner";
@@ -40,15 +43,15 @@ const Speaking = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="py-20 md:py-32 bg-card">
-        <div className="container mx-auto px-4 md:px-8">
-          <SectionHeading
-            label="Speaking"
-            title="Real Stories. Real Impact."
-            description="No scripts. No sugarcoating. Just raw truth, lived experience, and the kind of honesty that changes minds and opens hearts."
-          />
-        </div>
-      </section>
+      <PageHero
+        image={heroImage}
+        imageSmall={heroImageSmall}
+        alt="A single microphone on an empty stage under a golden spotlight"
+        focus="80% center"
+        label="Speaking"
+        title="Real Stories. Real Impact."
+        description="No scripts. No sugarcoating. Just raw truth, lived experience, and the kind of honesty that changes minds and opens hearts."
+      />
 
       {/* Speaker Bio */}
       <section className="py-16 md:py-24">
@@ -106,8 +109,8 @@ const Speaking = () => {
         <div className="container mx-auto px-4 md:px-8">
           <SectionHeading
             label="Book a Speaker"
-            title="Request a Speaking Engagement"
-            description="Fill out the form below and we'll get back to you within 48 hours."
+        title="Request a Speaking Engagement"
+        description="Fill out the form below and we'll get back to you within 48 hours."
           />
           <FadeInView>
             <form
